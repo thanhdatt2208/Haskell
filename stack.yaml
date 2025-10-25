@@ -1,0 +1,13 @@
+resolver: lts-22.39
+
+packages:
+- .
+
+extra-deps:
+  - cryptohash-md5-0.11.101.0@sha256:710bd48e31f4e3b5b4efd4174e4cd260be7d6ab9a6e0e935c8f9e0b1b8e6e3b5,1735
+  - cryptohash-sha1-0.11.101.0@sha256:99a9e1e3e3b5b4efd4174e4cd260be7d6ab9a6e0e935c8f9e0b1b8e6e3b5,1735
+
+allow-newer: true
+
+ghc-options:
+  "$locals": -Wall -Wcompat -Widentities -Wincomplete-record-updates -Wincomplete-uni-patterns -Wmissing-export-lists -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints
